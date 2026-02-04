@@ -1,0 +1,8 @@
+# TODO CLI - Requirements
+# 
+# This application uses only Python standard library modules.
+# No external dependencies are required.
+#
+# Optional development dependencies:
+# pytest>=7.0.0      # For running tests with pytest
+# pytest-cov>=4.0.0  # For coverage reports
